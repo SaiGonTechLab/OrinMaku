@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrinMaku</title>
+<style>
+  :root{--bg:#1a1c29;--bg2:#2a2d45;--card:#23263a;--gold:#ffd24a;--text:#eaf2ff;--muted:#9aa3bd;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--text);background:linear-gradient(160deg,#1a1c29,#2a2d45 60%,#3a1f46);min-height:100vh;
+    display:flex;align-items:center;justify-content:center;padding:24px;}
+  .card{max-width:560px;width:100%;text-align:center;background:rgba(35,38,58,.6);
+    border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:48px 32px;
+    box-shadow:0 20px 60px rgba(0,0,0,.4);backdrop-filter:blur(6px);}
+  h1{font-size:48px;margin:.2em 0 0;color:var(--gold);letter-spacing:1px;}
+  .tag{color:var(--text);opacity:.85;margin:.2em 0 1.6em;font-size:18px;}
+  .by{color:var(--muted);font-size:14px;margin-top:2em;}
+  .links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:8px;}
+  a.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:14px;
+    background:var(--gold);color:#1a1c29;box-shadow:0 4px 0 #c79a1f;transition:transform .1s;}
+  a.btn.alt{background:#7c7bff;color:#fff;box-shadow:0 4px 0 #4e4dc0;}
+  a.btn:active{transform:translateY(2px);box-shadow:none;}
+  .emoji{font-size:64px}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">&#127855;</div>
+    <h1>OrinMaku</h1>
+    <p class="tag">Merge the Maku! &middot; a cozy physics merge game</p>
+    <div class="links">
+      <a class="btn" href="privacy.html">Privacy Policy</a>
+      <a class="btn alt" href="terms.html">Terms of Service</a>
+    </div>
+    <p class="by">&copy; 2026 SaiGonTechLab</p>
+  </div>
+</body>
+</html>
